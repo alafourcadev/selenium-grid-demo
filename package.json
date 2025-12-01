@@ -1,0 +1,16 @@
+{
+  "name": "selenium-grid-demo",
+  "version": "1.0.0",
+  "description": "Selenium Grid Demo con Docker - 2025",
+  "scripts": {
+    "test": "mocha tests/*.js --timeout 60000",
+    "grid:up": "docker compose up -d",
+    "grid:down": "docker compose down"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.27.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.8.2"
+  }
+}
